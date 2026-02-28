@@ -1,0 +1,239 @@
+/* =====================
+   Global Reset & Base Styles
+   ===================== */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    background: #f4f4f9;
+    color: #333;
+}
+
+/* Container utility for centering content */
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 1rem;
+}
+
+/* =====================
+   Navbar and Navigation
+   ===================== */
+nav {
+    background: #fff;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+nav .logo {
+    font-size: 1.5rem;
+    font-weight: bold;
+    color: #333;
+    text-decoration: none;
+    padding: 1rem;
+    display: inline-block;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav li {
+    margin: 0 0.5rem;
+}
+
+nav a {
+    color: #555;
+    text-decoration: none;
+    padding: 0.75rem 1rem;
+    border-radius: 4px;
+    transition: background 0.3s, color 0.3s;
+}
+
+/* hover and focus show the same visual change for accessibility */
+nav a:hover,
+nav a:focus {
+    background: #007bff;
+    color: #fff;
+    outline: none;
+    /* remove default outline, we provide our own earlier */
+}
+
+nav a:active {
+    background: #0056b3;
+}
+
+/* =====================
+   Buttons
+   ===================== */
+button,
+.btn {
+    display: inline-block;
+    font-size: 1rem;
+    padding: 0.75rem 1.25rem;
+    border: 2px solid #007bff;
+    background: #007bff;
+    color: #fff;
+    border-radius: 4px;
+    cursor: pointer;
+    transition: background 0.3s, color 0.3s, transform 0.2s;
+}
+
+button:hover,
+.btn:hover {
+    background: #0056b3;
+}
+
+button:focus,
+.btn:focus {
+    outline: 3px solid #80bdff;
+    /* custom focus ring for keyboard users */
+    outline-offset: 2px;
+}
+
+button:active,
+.btn:active {
+    transform: scale(0.98);
+    /* subtle "press" effect */
+}
+
+/* =====================
+   Form Elements
+   ===================== */
+input[type="text"],
+input[type="email"],
+input[type="password"],
+textarea,
+select {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+    border-color: #007bff;
+    box-shadow: 0 0 0 3px rgba(0, 123, 255, 0.25);
+    outline: none;
+    /* remove default outline, visual from box-shadow */
+}
+
+/* =====================
+   Utility Classes
+   ===================== */
+.text-center {
+    text-align: center;
+}
+
+.mt-1 {
+    margin-top: 1rem;
+}
+
+.mb-1 {
+    margin-bottom: 1rem;
+}
+
+/* =====================
+   Cards
+   ===================== */
+.card {
+    background: #fff;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.15);
+}
+
+.card a {
+    text-decoration: none;
+    color: inherit;
+}
+
+/* =====================
+   Link Styles
+   ===================== */
+a {
+    color: #007bff;
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+a:hover {
+    color: #0056b3;
+}
+
+a:focus {
+    outline: 2px dashed #80bdff;
+    outline-offset: 2px;
+}
+
+/* =====================
+   Typography
+   ===================== */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    margin-bottom: 1rem;
+    color: #333;
+}
+
+/* =====================
+   Accessibility Helpers
+   ===================== */
+:focus-visible {
+    outline: 2px solid #80bdff;
+    outline-offset: 2px;
+}
+
+/* =====================
+   Custom Scrollbar (Webkit only)
+   ===================== */
+::-webkit-scrollbar {
+    width: 12px;
+}
+
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #c1c1c1;
+    border-radius: 6px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: #a8a8a8;
+}
+
+/* =====================
+   Responsive Adjustments
+   ===================== */
+@media (max-width: 768px) {
+    nav ul {
+        flex-direction: column;
+    }
+
+    nav li {
+        margin: 0.25rem 0;
+    }
+}
